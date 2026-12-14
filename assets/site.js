@@ -23,21 +23,42 @@
   links.forEach(function (a) { a.addEventListener('click', function () { menu.classList.remove('open'); btn.setAttribute('aria-expanded', false); }); });
 
   // films grid
-  var grid = document.getElementById('film-grid');
-  (window.FILMS || []).forEach(function (f) {
+  var wrapF = document.getElementById('film-series');
+  function tile(f, hidden) {
     var el = document.createElement('div');
-    if (!f.src) {
-      el.className = 'film soon';
-      el.textContent = f.title || 'Coming soon';
-    } else {
-      el.className = 'film rv';
-      el.setAttribute('data-play', f.src);
-      el.setAttribute('role', 'button');
-      el.setAttribute('tabindex', '0');
-      el.innerHTML = (f.poster ? '<img loading="lazy" alt="" src="' + f.poster + '">' : '') +
-        '<div class="cap"><b>' + f.title + '</b>' + (f.topic || '') + '</div>';
+    el.className = 'film' + (hidden ? ' more' : ' rv');
+    el.setAttribute('data-play', f.src);
+    el.setAttribute('role', 'button');
+    el.setAttribute('tabindex', '0');
+    el.setAttribute('aria-label', 'Play ' + f.title);
+    el.innerHTML = '<img loading="lazy" alt="" src="' + f.poster + '">' +
+      '<div class="cap"><b>' + f.title + '</b>' + (f.topic || '') + '</div>';
+    return el;
+  }
+  (window.FILM_SERIES || []).forEach(function (s) {
+    var box = document.createElement('div');
+    box.className = 'series';
+    box.innerHTML = '<div class="series-head rv"><h3>' + s.name + '</h3><span class="mono">' + s.films.length +
+      (s.films.length === 1 ? ' film' : ' films') + '</span><p>' + s.note + '</p></div>';
+    var grid = document.createElement('div');
+    grid.className = 'films';
+    s.films.forEach(function (f, i) { grid.appendChild(tile(f, i >= s.show)); });
+    box.appendChild(grid);
+    if (s.films.length > s.show) {
+      var b = document.createElement('button');
+      b.className = 'btn btn-ghost more-btn';
+      b.type = 'button';
+      b.textContent = 'All ' + s.films.length + ' films';
+      b.setAttribute('aria-expanded', 'false');
+      b.addEventListener('click', function () {
+        var open = grid.classList.toggle('all');
+        b.setAttribute('aria-expanded', open);
+        b.textContent = open ? 'Show fewer' : 'All ' + s.films.length + ' films';
+        if (!open) box.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+      box.appendChild(b);
     }
-    grid.appendChild(el);
+    wrapF.appendChild(box);
   });
 
   // video modal
