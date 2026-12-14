@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sagi Elmaliach · Games, Films &amp; the Machine</title>
+<meta name="description" content="Technical Product Manager building learning games, animated films and the AI production line that makes them.">
+<meta property="og:title" content="Sagi Elmaliach · Games, Films &amp; the Machine">
+<meta property="og:description" content="Technical Product Manager · Game &amp; AI Content. 700+ game stations, 150+ animated films, 15 AI agents.">
+<meta property="og:image" content="assets/img/og.jpg">
+<meta name="theme-color" content="#05050A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2305050A'/%3E%3Ctext x='32' y='45' font-family='Impact,sans-serif' font-size='34' text-anchor='middle' fill='%23C6FF3D'%3ESE%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="glow-bg"></div>
+
+<header class="nav" id="top">
+  <a href="#top" class="logo">SAGI<span>/</span>ELMALIACH</a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="links">Menu</button>
+  <nav class="links" id="links">
+    <a href="#reel">Reel</a><a href="#work">Games</a><a href="#machine">Machine</a><a href="#films">Films</a><a href="#about">About</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero wrap" id="reel">
+  <h1 class="disp">Games. <span class="o">Films.</span><br>The machine.</h1>
+  <div class="hero-row">
+    <div class="hero-copy">
+      <span class="kicker">Technical Product Manager · Game &amp; AI Content</span>
+      <p>I own a live learning game played by thousands of students across Israel, and I built the AI production line behind it: 15 agents that turn a topic into games, maps and animated films, from brief to live in weeks.</p>
+      <div class="ctas">
+        <button class="btn btn-li" data-play="assets/video/showreel.mp4">▶ Watch the showreel</button>
+        <a class="btn btn-ghost" href="#work">See the games</a>
+      </div>
+    </div>
+    <div class="reel" data-play="assets/video/showreel.mp4" role="button" tabindex="0" aria-label="Play showreel">
+      <video src="assets/video/hero-loop.mp4" poster="assets/img/hero-poster.jpg" muted loop playsinline autoplay></video>
+      <div class="play"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="#000"/></svg></div>
+      <div class="tc mono">SHOWREEL · 1:38</div><div class="rec mono">REC</div>
+    </div>
+  </div>
+</section>
+
+<div class="strip rv">
+  <div><b>700<span>+</span></b><small>game stations</small></div>
+  <div><b>150<span>+</span></b><small>animated films</small></div>
+  <div><b>15</b><small>AI agents</small></div>
+  <div><b>3</b><small>languages</small></div>
+  <div><b>2–3<span>wk</span></b><small>brief to live</small></div>
+</div>
+
+<section class="block wrap" id="work">
+  <div class="sec-head"><h2 class="disp">Selected work</h2><small>/ games · systems</small></div>
+  <div class="work">
+    <a class="card rv" href="#story-garden"><img src="assets/img/sg-01-welcome.jpg" alt="Story Garden word-root tree mini-game with the companion character" loading="lazy"><div class="ov"><span class="tag">Web game · built from scratch</span><h3 class="disp">Story Garden</h3><p>Creating a book is the adventure: a six-stage quest, an AI companion and nine literacy mini-games.</p><span class="more">Case study →</span></div></a>
+    <a class="card rv" href="#nick-challenge"><img src="assets/img/nc-map-wide.jpg" alt="Nick Challenge island map with game stations" loading="lazy"><div class="ov"><span class="tag">Live game · product owner</span><h3 class="disp">Nick Challenge</h3><p>A national school competition with a game-station map, a live leaderboard and a winners' ceremony.</p><span class="more">Case study →</span></div></a>
+    <a class="card rv" href="#machine"><img src="assets/img/26-space-blender-stage.jpg" alt="Blender 3D stage beside the final animation frame" loading="lazy"><div class="ov"><span class="tag">AI system · architect</span><h3 class="disp">The Machine</h3><p>15 AI agents, from a requested topic to a finished challenge.</p><span class="more">How it works →</span></div></a>
+  </div>
+
+  <article class="case" id="story-garden">
+    <div class="case-media rv">
+      <div class="m"><video src="assets/video/sg-writing.mp4" poster="assets/img/sg-03-companion-hint.jpg" muted loop playsinline autoplay></video></div>
+      <div class="duo"><div class="m"><video src="assets/video/sg-tree.mp4" poster="assets/img/sg-05-word-family-tree-success.jpg" muted loop playsinline autoplay></video></div><div class="m"><img src="assets/img/sg-02-art-style-selection.jpg" alt="Choosing an illustration style for the hero" loading="lazy"></div></div>
+      <button class="m play-tile" data-play="assets/video/sg-book.mp4" aria-label="Play the narrated book"><img src="assets/img/sg-10-finished-cover.jpg" alt="The finished illustrated book cover" loading="lazy"><span>▶ Hear the narrated book</span></button>
+    </div>
+    <div class="rv">
+      <span class="tag">Web game · Nick Academy · 2026</span>
+      <h3 class="disp">Story Garden</h3>
+      <div class="role mono">Product, game design &amp; build · took a shelved product and rebuilt it from scratch</div>
+      <ul>
+        <li>A browser game where <b>creating a book is the adventure</b>. Players pick a hero and an art style and build their story through a six-stage quest. The reward is their own illustrated, narrated book.</li>
+        <li>A central <b>AI companion character</b> gives hints and offers to solve a step together when a player gets stuck. Every move traces back to an explainable decision engine, covered by <b>1,400+ automated tests</b>.</li>
+        <li>Turned waiting into play: while the book is generated, players play one of <b>nine Hebrew literacy mini-games</b> with difficulty levels, stars and level-ups. Solving one unlocks the book.</li>
+        <li>Learning lives inside the mechanics: word roots grow a tree, and arranging words builds a sentence. An entry level supports beginning readers.</li>
+        <li><b>Played by whole classes in schools.</b> The full player funnel is tracked in Mixpanel.</li>
+      </ul>
+      <div class="pills"><span>Next.js</span><span>React</span><span>TypeScript</span><span>Canvas / SVG</span><span>Python</span><span>PostgreSQL</span><span>AWS</span><span>AI text · art · voice</span></div>
+      <a class="link" href="https://illustrated-story.org/" target="_blank" rel="noopener">Visit Story Garden ↗</a>
+    </div>
+  </article>
+
+  <article class="case flip" id="nick-challenge">
+    <div class="case-media rv">
+      <div class="m"><video src="assets/video/nc-games.mp4" poster="assets/img/12-challenge-complete-demo.jpg" muted loop playsinline autoplay></video></div>
+      <div class="m"><video src="assets/video/nc-map.mp4" poster="assets/img/nc-map-poster.jpg" muted loop playsinline autoplay></video></div>
+      <div class="duo"><div class="m"><img src="assets/img/11-leaderboard-demo.jpg" alt="Class leaderboard (sample data)" loading="lazy"></div><div class="m"><img src="assets/img/12-challenge-complete-demo.jpg" alt="Challenge complete card (sample data)" loading="lazy"></div></div>
+    </div>
+    <div class="rv">
+      <span class="tag">Live game · Nick Academy (Nickelodeon-licensed) · 2026</span>
+      <h3 class="disp">Nick Challenge</h3>
+      <div class="role mono">Technical Product Manager · owner end to end · reports to the VP</div>
+      <ul>
+        <li>A competitive learning game played by <b>thousands of students in dozens of schools</b> across Israel, in three formats: one day, one school week, or several months.</li>
+        <li>A map of game stations with points, stars and collectibles, individual and class scores, and a <b>live leaderboard across classes and schools</b>, including multi-school events.</li>
+        <li>The season arc: the ranking is hidden on the last day and revealed at a <b>winners' ceremony</b>, usually with the city mayor and a TV host.</li>
+        <li>I own everything that goes in: game mix and count, story, look and feel, creative and learning films, with the team and external vendors.</li>
+        <li>Added <b>web mini-games</b> as a new game type, which opened about 250 new games without changing the core game.</li>
+      </ul>
+      <div class="pills"><span>LiveOps</span><span>Game content</span><span>Leaderboards</span><span>8 game types</span><span>Hebrew · Arabic · English</span></div>
+    </div>
+  </article>
+</section>
+
+<section class="block wrap" id="machine">
+  <div class="sec-head"><h2 class="disp">The machine</h2><small>/ 15 AI agents · one decision board</small></div>
+  <p class="lead rv">A production line I designed and run. It takes a requested topic (a curriculum unit, a special week, another language or grade) and turns it into a complete challenge: a map, 75–120 game stations and a film every day. I review every challenge down to the frame.</p>
+  <div class="pipe">
+    <div class="step rv"><span class="n mono">01</span><h4>Brief</h4><p>A topic comes in from a school or the team.</p></div>
+    <div class="step rv"><span class="n mono">02</span><h4>Research</h4><p>Facts checked against official curriculum sources.</p></div>
+    <div class="step rv"><span class="n mono">03</span><h4>Story</h4><p>Script, characters and a route across the map.</p></div>
+    <div class="step rv"><span class="n mono">04</span><h4>Make</h4><p>Games, art, films, voice, lip-sync, sound.</p></div>
+    <div class="step rv"><span class="n mono">05</span><h4>Gates</h4><p>Automated checks plus review agents.</p></div>
+    <div class="step hl rv"><span class="n mono">06</span><h4>Decide</h4><p>Every human call on one decision board.</p></div>
+  </div>
+  <div class="bts">
+    <figure class="rv"><img src="assets/img/25-riverbank-shot-plan.jpg" alt="Shot plan beside the final film frames" loading="lazy"><figcaption><b>Plan every shot</b> The shot plan on top, the finished film below.</figcaption></figure>
+    <figure class="rv"><img src="assets/img/26-space-blender-stage.jpg" alt="Blender blocking beside the animation frame" loading="lazy"><figcaption><b>Stage it in 3D</b> Blender blocking that locks camera and layout.</figcaption></figure>
+    <figure class="rv"><img src="assets/img/24-leaf-qa-revision.jpg" alt="Before and after a QA revision" loading="lazy"><figcaption><b>QA catches it</b> A flat leaf replaces an upright one so the beetles can move.</figcaption></figure>
+    <figure class="rv"><img src="assets/img/23-decision-board.jpg" alt="Decision board cards" loading="lazy"><figcaption><b>One decision board</b> Every human call lands here as a card.</figcaption></figure>
+  </div>
+  <div class="crew rv">
+    <span><i>●</i>researcher</span><span><i>●</i>screenwriter</span><span><i>●</i>director</span><span><i>●</i>art director</span><span><i>●</i>production &amp; FX designer</span><span><i>●</i>acting coach</span><span><i>●</i>editor</span><span><i>●</i>sound designer</span><span><i>●</i>3D stage builder</span><span><i>●</i>map designer</span><span><i>●</i>route designer</span><span><i>●</i>script critic</span><span><i>●</i>continuity supervisor</span><span><i>●</i>first viewer</span><span><i>●</i>decision agent</span>
+  </div>
+  <div class="facts">
+    <div class="sk rv"><h4>Quality gates</h4><p>Fact-checking, game-to-film consistency, Hebrew pronunciation, style and package validity, plus a script critic and a continuity supervisor.</p></div>
+    <div class="sk rv"><h4>Calibrated, not strict</h4><p>In one day the checker raised 78 findings, and 61 were taste notes, not defects. After calibration, a four-film production day closed in about 14 hours instead of 48.</p></div>
+    <div class="sk rv"><h4>One fix round</h4><p>Endless review loops were eating about half of production time. Now each film gets one fix round, and every decision lands as a card on one board.</p></div>
+  </div>
+</section>
+
+<section class="block wrap" id="films">
+  <div class="sec-head"><h2 class="disp">Films</h2><small>/ animated · made by the machine</small></div>
+  <p class="lead rv">150+ animated films in Hebrew, Arabic and English, for grades 3–9: history, civics, financial literacy, AI ethics, science and math. A few of them, in Hebrew:</p>
+  <div class="films" id="film-grid"></div>
+</section>
+
+<section class="block wrap" id="about">
+  <div class="sec-head"><h2 class="disp">About</h2><small>/ how I got here</small></div>
+  <div class="about">
+    <div class="rv">
+      <p>I spent close to ten years making things people react to: campaign creative and e-commerce for an Apple reseller, then four years at a branding studio producing ads, video and motion for clients.</p>
+      <p>In late 2024 I left to teach myself to build, and spent 2025 shipping my own AI products full time. In 2026 I joined <b>Nick Academy</b>, where I own the games and the content, and write much of the code myself.</p>
+      <p>What I care about: <b>the player's first seconds</b>, systems that get faster every time they run, and a human eye on every final frame. I work with AI every day, and I stay the one steering it.</p>
+      <div class="ctas"><a class="btn btn-li" href="assets/Sagi_Elmaliach_Resume.pdf" target="_blank" rel="noopener">Download resume ↓</a></div>
+    </div>
+    <div class="timeline rv">
+      <div class="tl"><small>2026 – now</small><b>Technical Product Manager</b><span>Nick Academy · games, content &amp; the machine</span></div>
+      <div class="tl"><small>2024 – 2025</small><b>AI builder</b><span>Own AI products, from definition to code</span></div>
+      <div class="tl"><small>2020 – 2024</small><b>Marketing &amp; Creative Projects Lead</b><span>Socha, branding &amp; digital studio</span></div>
+      <div class="tl"><small>2015 – 2020</small><b>Marketing &amp; E-commerce Manager</b><span>iStore, Apple reseller · 35% revenue growth</span></div>
+    </div>
+  </div>
+  <div class="skills">
+    <div class="sk rv"><h4>Product</h4><p>Game &amp; learning products, LiveOps, roadmaps, funnels and analytics, working with schools and players.</p></div>
+    <div class="sk rv"><h4>AI systems</h4><p>Multi-agent pipelines, quality gates and calibrated judges, MCP, Claude Code, evals.</p></div>
+    <div class="sk rv"><h4>Creative AI</h4><p>Higgsfield, Kling, Wan, Nano Banana, ElevenLabs; character consistency, lip-sync, Blender 3D stages.</p></div>
+    <div class="sk rv"><h4>Build</h4><p>TypeScript, React / Next.js, Python, PostgreSQL, AWS, Canvas / SVG, FFmpeg.</p></div>
+  </div>
+</section>
+</main>
+
+<section class="contact" id="contact">
+  <h2 class="disp">Let's build<br><span class="o">the next one.</span></h2>
+  <div class="row">
+    <a class="btn btn-li" href="mailto:sagi.elma@gmail.com">sagi.elma@gmail.com</a>
+    <a class="btn btn-ghost" href="https://www.linkedin.com/in/sagi-elmaliach" target="_blank" rel="noopener">LinkedIn ↗</a>
+    <a class="btn btn-ghost" href="assets/Sagi_Elmaliach_Resume.pdf" target="_blank" rel="noopener">Resume ↓</a>
+  </div>
+</section>
+<footer><span>© 2026 Sagi Elmaliach · Tel Aviv</span><span class="mono">built with AI, steered by me</span></footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Video player">
+  <button class="x" aria-label="Close">Close ✕</button>
+  <video controls playsinline></video>
+</div>
+
+<script src="assets/films.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>
