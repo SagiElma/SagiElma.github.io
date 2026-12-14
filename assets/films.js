@@ -41,14 +41,6 @@
         f('17-tower-lock', 'The Tower Lock', 'Order of operations'),
         f('18-the-captains-die', "The Captain's Die", 'Probability and certainty')
       ]
-    },
-    {
-      name: 'Brazil',
-      note: 'Culture and geography series · Portuguese edition · an English edition is in production',
-      show: 1,
-      films: [
-        f('27-river-villages', 'Indigenous Villages', 'Rainforest homes and canoe travel · silent cut')
-      ]
     }
   ];
 })();

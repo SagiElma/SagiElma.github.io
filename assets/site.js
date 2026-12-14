@@ -126,8 +126,8 @@
       ['04-distant-tower', 'Telescope view of the tower base'], ['07-basket-row', 'Sorting into baskets'], ['06-division-model', 'Setting out groups and pieces'], ['09-platform', 'The crew at the stair landing']],
       a: 'blender', b: 'final', pre: 'math' },
     sw: { l: 'Blender', r: 'Work in progress', pairs: [
-      ['04-lamp-and-planet', 'The striped planet beside the lamp'], ['07-robot-orbit', 'The robot circles the instructor'], ['09-inner-planets', 'Pointing toward the inner planets'],
-      ['05-striped-planet', 'Model planet in the pupil’s hands'], ['06-orbital-motion', 'Demonstrating the arc of an orbit'], ['08-robot-spin', 'The robot spins near the telescope'], ['10-robot-return', 'Robot returns to the instructor']],
+      ['08-robot-spin', 'The robot spins near the telescope'], ['09-inner-planets', 'Pointing toward the inner planets'],
+      ['10-robot-return', 'Robot returns to the instructor'], ['07-robot-orbit', 'The robot circles the instructor']],
       a: 'blender', b: 'wip', pre: 'space' },
     br: { l: 'Location plate', r: 'Work in progress', pairs: [
       ['04-court', 'A wide view of the sports court'], ['01-entrance', 'The entrance gate and a new arrival'], ['02-courtyard', 'Running across the courtyard'],
