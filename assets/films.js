@@ -6,6 +6,24 @@
   }
   window.FILM_SERIES = [
     {
+      name: 'Math Voyage',
+      note: 'Animated math adventures · Hebrew · grade 4',
+      show: 3,
+      films: [
+        f('25-lights-in-the-fog', 'Lights in the Fog', 'Angles and a lighthouse beam · silent cut'),
+        f('17-tower-lock', 'The Tower Lock', 'Order of operations'),
+        f('18-the-captains-die', "The Captain's Die", 'Probability and certainty')
+      ]
+    },
+    {
+      name: 'Brazil',
+      note: 'Culture and geography series · Portuguese edition · an English edition is in production',
+      show: 1,
+      films: [
+        f('27-river-villages', 'Indigenous Villages', 'Rainforest homes and canoe travel · silent cut')
+      ]
+    },
+    {
       name: 'BioMimicry JH',
       note: '20-film science series · Hebrew · a field researcher learns how nature solves engineering problems',
       show: 6,
@@ -30,15 +48,6 @@
         f('16-termite-architecture', 'Termite Architecture', 'Passive cooling'),
         f('40-desert-fieldwork', 'Desert Fieldwork', 'Field journal 5 · heat and water'),
         f('42-locust-digging', 'Locust Digging', 'The limits of natural design')
-      ]
-    },
-    {
-      name: 'Math Voyage',
-      note: 'Animated math adventures · Hebrew',
-      show: 2,
-      films: [
-        f('17-tower-lock', 'The Tower Lock', 'Order of operations'),
-        f('18-the-captains-die', "The Captain's Die", 'Probability and certainty')
       ]
     }
   ];

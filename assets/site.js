@@ -93,6 +93,79 @@
   modal.querySelector('.x').addEventListener('click', closeV);
   modal.addEventListener('click', function (e) { if (e.target === modal) closeV(); });
 
+  // lazy videos: load and play only while visible
+  var lazyV = document.querySelectorAll('video[data-src]');
+  function vis(v, on) {
+    if (on) { if (!v.src) v.src = v.getAttribute('data-src'); var p = v.play(); if (p) p.catch(function () {}); }
+    else if (v.src) v.pause();
+  }
+  if ('IntersectionObserver' in window) {
+    var vio = new IntersectionObserver(function (es) { es.forEach(function (x) { vis(x.target, x.isIntersecting); }); }, { rootMargin: '200px 0px' });
+    lazyV.forEach(function (v) { vio.observe(v); });
+  } else { lazyV.forEach(function (v) { v.src = v.getAttribute('data-src'); }); }
+
+  // simple tab groups (game kits)
+  function tabs(btnSel, attr, panelAttr) {
+    var btns = document.querySelectorAll(btnSel);
+    btns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        btns.forEach(function (x) { x.classList.toggle('on', x === b); x.setAttribute('aria-selected', x === b); });
+        document.querySelectorAll('[' + panelAttr + ']').forEach(function (p) {
+          var show = p.getAttribute(panelAttr) === b.getAttribute(attr);
+          p.hidden = !show; p.classList.toggle('on', show);
+        });
+      });
+    });
+  }
+  tabs('.kt', 'data-kit', 'data-panel');
+
+  // Blender → film compare slider
+  var CMP = {
+    mv: { l: 'Blender', r: 'Final film', pairs: [
+      ['10-beam-lock', 'A map locks into the beam'], ['05-beam-symbols', 'Reading symbols on the beam'], ['08-tower-base', 'The tower platform behind the speaker'],
+      ['04-distant-tower', 'Telescope view of the tower base'], ['07-basket-row', 'Sorting into baskets'], ['06-division-model', 'Setting out groups and pieces'], ['09-platform', 'The crew at the stair landing']],
+      a: 'blender', b: 'final', pre: 'math' },
+    sw: { l: 'Blender', r: 'Work in progress', pairs: [
+      ['04-lamp-and-planet', 'The striped planet beside the lamp'], ['07-robot-orbit', 'The robot circles the instructor'], ['09-inner-planets', 'Pointing toward the inner planets'],
+      ['05-striped-planet', 'Model planet in the pupil’s hands'], ['06-orbital-motion', 'Demonstrating the arc of an orbit'], ['08-robot-spin', 'The robot spins near the telescope'], ['10-robot-return', 'Robot returns to the instructor']],
+      a: 'blender', b: 'wip', pre: 'space' },
+    br: { l: 'Location plate', r: 'Work in progress', pairs: [
+      ['04-court', 'A wide view of the sports court'], ['01-entrance', 'The entrance gate and a new arrival'], ['02-courtyard', 'Running across the courtyard'],
+      ['03-classroom', 'Classroom clock and raised hands'], ['05-catch', 'Celebrating a catch by the court']],
+      a: 'plate', b: 'wip', pre: 'brazil' }
+  };
+  var cmp = document.getElementById('cmp');
+  if (cmp) {
+    var ia = cmp.querySelector('.ca'), ib = cmp.querySelector('.cb'), rng = cmp.querySelector('input'),
+      th = document.getElementById('cmpThumbs'), cap = document.getElementById('cmpCap'),
+      L = document.getElementById('cmpL'), R = document.getElementById('cmpR'), cur = 'mv';
+    function src(set, id, k) { return 'assets/img/v2/cmp/' + set.pre + '-' + id + '-' + k + '.jpg'; }
+    function show(i) {
+      var set = CMP[cur], p = set.pairs[i];
+      ia.src = src(set, p[0], set.a); ib.src = src(set, p[0], set.b);
+      cap.textContent = p[1];
+      th.querySelectorAll('button').forEach(function (b, j) { b.classList.toggle('on', j === i); });
+    }
+    function load(key) {
+      cur = key; var set = CMP[key]; L.textContent = set.l; R.textContent = set.r; th.innerHTML = '';
+      set.pairs.forEach(function (p, i) {
+        var b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', p[1]);
+        b.innerHTML = '<img loading="lazy" alt="" src="' + src(set, p[0], set.b) + '">';
+        b.addEventListener('click', function () { show(i); });
+        th.appendChild(b);
+      });
+      show(0);
+    }
+    rng.addEventListener('input', function () { cmp.style.setProperty('--p', rng.value + '%'); });
+    document.querySelectorAll('.bt').forEach(function (b) {
+      b.addEventListener('click', function () {
+        document.querySelectorAll('.bt').forEach(function (x) { x.classList.toggle('on', x === b); x.setAttribute('aria-selected', x === b); });
+        load(b.getAttribute('data-bl'));
+      });
+    });
+    load('mv');
+  }
+
   // reveal on scroll
   var rv = document.querySelectorAll('.rv');
   if ('IntersectionObserver' in window) {
