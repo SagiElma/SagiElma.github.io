@@ -13,5 +13,4 @@ Static site for GitHub Pages. No build step.
 ## Updating content
 - Showreel: replace `assets/video/showreel.mp4` (H.264 MP4, ideally under 50 MB).
 - Films: put MP4s in `assets/video/films/` and posters in `assets/img/films/`, then add entries in `assets/films.js`.
-- Resume: replace `assets/Sagi_Elmaliach_Resume.pdf`.
 - Text: edit `index.html`.
