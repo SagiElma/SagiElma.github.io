@@ -10,7 +10,7 @@
 <meta property="og:image" content="assets/img/og.jpg">
 <meta name="theme-color" content="#05050A">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2305050A'/%3E%3Ctext x='32' y='45' font-family='Impact,sans-serif' font-size='34' text-anchor='middle' fill='%23C6FF3D'%3ESE%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="assets/style.css?v=20261214b">
+<link rel="stylesheet" href="assets/style.css?v=20261214c">
 </head>
 <body>
 <div class="glow-bg"></div>
@@ -38,7 +38,7 @@
     <div class="reel" data-play="assets/video/showreel.mp4" role="button" tabindex="0" aria-label="Play showreel">
       <video src="assets/video/hero-loop.mp4" poster="assets/img/hero-poster.jpg" muted loop playsinline autoplay></video>
       <div class="play"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="#000"/></svg></div>
-      <div class="tc mono">SHOWREEL · 1:38</div><div class="rec mono">REC</div>
+      <div class="tc mono">SHOWREEL · 1:59</div><div class="rec mono">REC</div>
     </div>
   </div>
 </section>
@@ -83,7 +83,7 @@
 
   <article class="case flip" id="nick-challenge">
     <div class="case-media rv">
-      <div class="m"><video src="assets/video/nc-games.mp4" poster="assets/img/12-challenge-complete-demo.jpg" muted loop playsinline autoplay></video></div>
+      <div class="m"><video src="assets/video/kits-montage.mp4" poster="assets/img/kits-montage-poster.jpg" muted loop playsinline autoplay></video></div>
       <div class="m"><video src="assets/video/nc-map.mp4" poster="assets/img/nc-map-poster.jpg" muted loop playsinline autoplay></video></div>
       <div class="duo"><div class="m"><img src="assets/img/11-leaderboard-demo.jpg" alt="Class leaderboard (sample data)" loading="lazy"></div><div class="m"><img src="assets/img/12-challenge-complete-demo.jpg" alt="Challenge complete card (sample data)" loading="lazy"></div></div>
     </div>
@@ -99,8 +99,55 @@
         <li>Added <b>web mini-games</b> as a new game type, which opened about 250 new games without changing the core game.</li>
       </ul>
       <div class="pills"><span>LiveOps</span><span>Game content</span><span>Leaderboards</span><span>20+ game types</span><span>Hebrew · Arabic · English</span></div>
+      <a class="link" href="#kits">Games built for each film →</a>
     </div>
   </article>
+</section>
+
+<section class="block wrap" id="kits">
+  <div class="sec-head"><h2 class="disp">Games × films</h2><small>/ every film gets its games</small></div>
+  <p class="lead rv">The games aren't generic. Each film leads straight into web games themed on that film: its questions, its facts, its picture pairs, its world. A five-day series ships 15 subject films, 60 game stations and 15 visitor centers. The machine writes and checks the learning content and the themed art; the game teams' engines run it.</p>
+
+  <div class="f2g">
+    <figure class="rv"><img data-zoom src="assets/img/v2/kits/20-math-film-to-game.jpg" alt="A Math Voyage film frame beside the matching probability game" loading="lazy"><figcaption><b>Math Voyage · probability</b>The captain's die in the film becomes the question in the game: can you roll a seven?</figcaption></figure>
+    <figure class="rv"><img data-zoom src="assets/img/v2/kits/19-bio-film-to-game.jpg" alt="A BioMimicry film frame beside the matching game" loading="lazy"><figcaption><b>BioMimicry JH · water from the air</b>The fog-basking beetle in the film becomes a matching game about its wet and dry surfaces.</figcaption></figure>
+  </div>
+
+  <div class="kit-tabs rv" role="tablist">
+    <button class="kt on" role="tab" aria-selected="true" data-kit="mv">Math Voyage <span class="mono">grade 4</span></button>
+    <button class="kt" role="tab" aria-selected="false" data-kit="bio">BioMimicry JH <span class="mono">science</span></button>
+  </div>
+
+  <div class="kit-panel on" data-panel="mv">
+    <div class="kit-stats"><div><b>75</b><small>quiz questions</small></div><div><b>90</b><small>memory pairs</small></div><div><b>30</b><small>web game placements</small></div><div><b>17</b><small>game-and-kit combos</small></div></div>
+    <div class="kits">
+      <figure><video data-src="assets/video/v2/kit-09-math-abacus.mp4" poster="assets/img/v2/kits/09-math-abacus.jpg" muted loop playsinline preload="none"></video><figcaption><b>Abacus</b><span>Film: place value · the ship's abacus becomes playable: build 4,507.</span></figcaption></figure>
+      <figure><video data-src="assets/video/v2/kit-10-math-codebreaker.mp4" poster="assets/img/v2/kits/10-math-codebreaker.jpg" muted loop playsinline preload="none"></video><figcaption><b>Codebreaker</b><span>Film: place value · number patterns open the safes.</span></figcaption></figure>
+      <figure><video data-src="assets/video/v2/kit-11-math-stick-multiplication.mp4" poster="assets/img/v2/kits/11-math-stick-multiplication.jpg" muted loop playsinline preload="none"></video><figcaption><b>Stick multiplication</b><span>Film: decomposition · 12 × 3 as crossing sticks: 6 units, 3 tens.</span></figcaption></figure>
+      <figure><video data-src="assets/video/v2/kit-12-math-tower.mp4" poster="assets/img/v2/kits/12-math-tower.jpg" muted loop playsinline preload="none"></video><figcaption><b>Tower</b><span>Film: order of operations · the tower puzzle, as a game.</span></figcaption></figure>
+      <figure><video data-src="assets/video/v2/kit-13-math-fractions.mp4" poster="assets/img/v2/kits/13-math-fractions.jpg" muted loop playsinline preload="none"></video><figcaption><b>Fraction mahjong</b><span>Film: comparing fractions · ½, 2/4, 4/8 and a half circle.</span></figcaption></figure>
+      <figure><video data-src="assets/video/v2/kit-14-math-probability.mp4" poster="assets/img/v2/kits/14-math-probability.jpg" muted loop playsinline preload="none"></video><figcaption><b>Speed trivia</b><span>Film: probability · certain, possible, impossible.</span></figcaption></figure>
+      <figure><video data-src="assets/video/v2/kit-17-math-place-value-tilt.mp4" poster="assets/img/v2/kits/17-math-place-value-tilt.jpg" muted loop playsinline preload="none"></video><figcaption><b>Tilt maze</b><span>Film: large numbers · roll to the greatest of three.</span></figcaption></figure>
+      <figure><video data-src="assets/video/v2/kit-18-math-fraction-asteroids.mp4" poster="assets/img/v2/kits/18-math-fraction-asteroids.jpg" muted loop playsinline preload="none"></video><figcaption><b>Asteroid hit</b><span>Film: what is left? · aim for the right slice.</span></figcaption></figure>
+      <figure><video data-src="assets/video/v2/kit-16-math-match-three.mp4" poster="assets/img/v2/kits/16-math-match-three.jpg" muted loop playsinline preload="none"></video><figcaption><b>Match three</b><span>Film: box volume · the geometry review kit.</span></figcaption></figure>
+      <figure><video data-src="assets/video/v2/kit-15-math-plucks.mp4" poster="assets/img/v2/kits/15-math-plucks.jpg" muted loop playsinline preload="none"></video><figcaption><b>Plucks</b><span>Film: estimation · answer, then launch the disc.</span></figcaption></figure>
+    </div>
+  </div>
+
+  <div class="kit-panel" data-panel="bio" hidden>
+    <div class="kit-stats"><div><b>60</b><small>web game kits</small></div><div><b>8</b><small>game mechanics</small></div><div><b>15</b><small>subject films</small></div><div><b>4</b><small>games per film</small></div></div>
+    <div class="kits">
+      <figure><video data-src="assets/video/v2/kit-01-bio-lotus-tilt.mp4" poster="assets/img/v2/kits/01-bio-lotus-tilt.jpg" muted loop playsinline preload="none"></video><figcaption><b>Tilt maze</b><span>Film: The Lotus Effect · roll to how a leaf sheds dirt.</span></figcaption></figure>
+      <figure><video data-src="assets/video/v2/kit-03-bio-train-quiz.mp4" poster="assets/img/v2/kits/03-bio-train-quiz.jpg" muted loop playsinline preload="none"></video><figcaption><b>Speed trivia</b><span>Film: The Kingfisher and the Bullet Train.</span></figcaption></figure>
+      <figure><video data-src="assets/video/v2/kit-05-bio-morpho-tower.mp4" poster="assets/img/v2/kits/05-bio-morpho-tower.jpg" muted loop playsinline preload="none"></video><figcaption><b>Tower</b><span>Film: Morpho Blue · structural color marks the safe blocks.</span></figcaption></figure>
+      <figure><video data-src="assets/video/v2/kit-04-bio-bat-maze.mp4" poster="assets/img/v2/kits/04-bio-bat-maze.jpg" muted loop playsinline preload="none"></video><figcaption><b>Exit maze</b><span>Film: Bat Echolocation · answers open the doors.</span></figcaption></figure>
+      <figure><video data-src="assets/video/v2/kit-06-bio-bat-runner.mp4" poster="assets/img/v2/kits/06-bio-bat-runner.jpg" muted loop playsinline preload="none"></video><figcaption><b>Runner</b><span>Film: Bat Echolocation · pick the gate with the right answer.</span></figcaption></figure>
+      <figure><video data-src="assets/video/v2/kit-07-bio-fog-pairs.mp4" poster="assets/img/v2/kits/07-bio-fog-pairs.jpg" muted loop playsinline preload="none"></video><figcaption><b>Connect pairs</b><span>Film: Harvesting Fog · link each surface to what it does with water.</span></figcaption></figure>
+      <figure><video data-src="assets/video/v2/kit-08-bio-fog-asteroids.mp4" poster="assets/img/v2/kits/08-bio-fog-asteroids.jpg" muted loop playsinline preload="none"></video><figcaption><b>Asteroid hit</b><span>Film: Harvesting Fog · the answer picks the color to hit.</span></figcaption></figure>
+      <figure><video data-src="assets/video/v2/kit-02-bio-flight-mahjong.mp4" poster="assets/img/v2/kits/02-bio-flight-mahjong.jpg" muted loop playsinline preload="none"></video><figcaption><b>Mini mahjong</b><span>Daily review · concept, meaning, example and image from all three films.</span></figcaption></figure>
+    </div>
+  </div>
+  <p class="fine rv">Credit: the game platform, engines, interface and mechanics are built by the game development teams. The machine produces the film-linked learning content, themed art and kit configuration. Recordings are demo sessions of local builds.</p>
 </section>
 
 <section class="block wrap" id="machine">
@@ -140,7 +187,7 @@
       <p>Every agent has a desk. Desks animate from live job records, so I can see who is working on what, open any task, and step in. The Office is where the machine learns from my decisions.</p>
     </div>
     <div class="office-hero rv">
-      <div class="m"><video src="assets/video/office/10-desk-to-lesson.mp4" poster="assets/img/office/10-desk-to-lesson-poster.jpg" muted loop playsinline autoplay preload="none"></video></div>
+      <div class="m"><video src="assets/video/v2/office-07-day-in-the-office.mp4" poster="assets/img/v2/office-07-day-in-the-office.jpg" muted loop playsinline autoplay preload="none"></video></div>
     </div>
     <div class="ofeat">
       <figure class="rv"><img data-zoom="assets/img/office/01-office-floor.jpg" src="assets/img/office/01-office-floor-t.jpg" alt="The Office floor with role-based desks and task bubbles" loading="lazy"><figcaption><b>Floor</b>Desks refresh from job records every five seconds. Several jobs can share one desk.</figcaption></figure>
@@ -151,6 +198,31 @@
       <figure class="rv"><img data-zoom="assets/img/office/06-decision-queue.jpg" src="assets/img/office/06-decision-queue-t.jpg" alt="Decision queue" loading="lazy"><figcaption><b>Decisions</b>Every question that needs me arrives as a card with media and alternatives. Compare, choose, add a note.</figcaption></figure>
     </div>
     <p class="fine rv">Office images are English replays of the real interface, with role labels and anonymized, reconstructed production activity.</p>
+    <div class="lesson">
+      <div class="lesson-head rv">
+        <span class="tag">How the machine learns · one real case</span>
+        <h3 class="disp">A mistake becomes a rule</h3>
+      </div>
+      <div class="lesson-grid">
+        <div class="m rv"><video data-src="assets/video/v2/office-08-voice-lesson.mp4" poster="assets/img/v2/office-08-voice-lesson.jpg" muted loop playsinline preload="none" aria-label="Voice continuity case study"></video></div>
+        <ol class="steps rv">
+          <li><b>Finding</b>A review missed a character's voice changing on the last line. A pitch check caught it: 204 Hz against a 391 Hz sample.</li>
+          <li><b>Proposal</b>The supervisor proposed checking every line against the chosen voice before assembly, with longer reference samples.</li>
+          <li><b>My decision</b>It reached me as a card on the decision board. I approved it as a permanent check.</li>
+          <li><b>New rule</b>The rule went into the supervisor's instructions and the production runbook.</li>
+          <li><b>First use</b>The next take repeated the problem. The check stopped it before it got through.</li>
+          <li><b>Later</b>With fixed dialogue, all 9 lines matched. A later four-scene short matched all 15.</li>
+        </ol>
+      </div>
+      <div class="desks">
+        <figure class="rv"><img data-zoom="assets/img/v2/office/05-role-history.jpg" src="assets/img/v2/office/05-role-history-t.jpg" alt="The supervisor's role history" loading="lazy"><figcaption><b>Role history</b>Every rule a role picked up, with the date and the reason.</figcaption></figure>
+        <figure class="rv"><img data-zoom="assets/img/v2/office/01-director.jpg" src="assets/img/v2/office/01-director-t.jpg" alt="The director's desk" loading="lazy"><figcaption><b>Director</b>Breaks the pilot into scenes and sets continuity.</figcaption></figure>
+        <figure class="rv"><img data-zoom="assets/img/v2/office/02-producer.jpg" src="assets/img/v2/office/02-producer-t.jpg" alt="The producer's desk" loading="lazy"><figcaption><b>Producer</b>Tracks scenes and keeps takes side by side.</figcaption></figure>
+        <figure class="rv"><img data-zoom="assets/img/v2/office/03-art-direction.jpg" src="assets/img/v2/office/03-art-direction-t.jpg" alt="The art direction desk" loading="lazy"><figcaption><b>Art direction</b>Reference sheets before anything is generated.</figcaption></figure>
+        <figure class="rv"><img data-zoom="assets/img/v2/office/04-supervisor.jpg" src="assets/img/v2/office/04-supervisor-t.jpg" alt="The supervisor's desk" loading="lazy"><figcaption><b>Supervisor</b>Opens a finding when the model and the numbers disagree.</figcaption></figure>
+        <figure class="rv"><img data-zoom="assets/img/v2/office/06-meeting-room.jpg" src="assets/img/v2/office/06-meeting-room-t.jpg" alt="The meeting room" loading="lazy"><figcaption><b>Meeting room</b>Each open conversation gets a chair.</figcaption></figure>
+      </div>
+    </div>
   </div>
 
   <article class="case job" id="map-job">
@@ -172,20 +244,42 @@
     </div>
   </article>
 
+  <div class="blender" id="blender">
+    <div class="office-head rv">
+      <span class="tag">Blender → film · my 3D staging</span>
+      <h3 class="disp">I build the set first</h3>
+      <p>For every scene I block the set in Blender: walls, props, where the characters stand and where the camera goes. Those renders steer the art and the animation, so the shots stay consistent from scene to scene. Drag the slider to see the stage under the finished frame.</p>
+    </div>
+    <div class="bl-tabs rv" role="tablist">
+      <button class="bt on" role="tab" aria-selected="true" data-bl="mv">Math Voyage <span class="mono">final</span></button>
+      <button class="bt" role="tab" aria-selected="false" data-bl="sw">Space Week <span class="mono">in production</span></button>
+      <button class="bt" role="tab" aria-selected="false" data-bl="br">Brazil · English <span class="mono">in production</span></button>
+    </div>
+    <div class="cmp rv" id="cmp" style="--p:50%">
+      <img class="cb" alt="" src="assets/img/v2/cmp/math-10-beam-lock-final.jpg">
+      <img class="ca" alt="" src="assets/img/v2/cmp/math-10-beam-lock-blender.jpg">
+      <span class="lab l mono" id="cmpL">Blender</span><span class="lab r mono" id="cmpR">Final film</span>
+      <span class="bar" aria-hidden="true"><i>⟷</i></span>
+      <input type="range" min="0" max="100" value="50" aria-label="Compare the Blender stage with the finished frame">
+    </div>
+    <div class="cmp-thumbs rv" id="cmpThumbs"></div>
+    <p class="cmp-cap rv" id="cmpCap"></p>
+    <div class="replays rv">
+      <figure><video data-src="assets/video/v2/math-01-block-the-set-replay.mp4" muted loop playsinline preload="none" poster="assets/img/v2/math-01-block-the-set-replay.jpg"></video><figcaption><b>Block the set</b>Math Voyage tower, in layers.</figcaption></figure>
+      <figure><video data-src="assets/video/v2/math-02-place-the-camera-replay.mp4" muted loop playsinline preload="none" poster="assets/img/v2/math-02-place-the-camera-replay.jpg"></video><figcaption><b>Place the camera</b>Framing the tower base.</figcaption></figure>
+      <figure><video data-src="assets/video/v2/space-01-block-the-set-replay.mp4" muted loop playsinline preload="none" poster="assets/img/v2/space-01-block-the-set-replay.jpg"></video><figcaption><b>Build the observatory</b>Shell, telescope, cast and planets.</figcaption></figure>
+      <figure><video data-src="assets/video/v2/space-03-adjust-the-layout-replay.mp4" muted loop playsinline preload="none" poster="assets/img/v2/space-03-adjust-the-layout-replay.jpg"></video><figcaption><b>Adjust the layout</b>Telescope, chair and orrery table.</figcaption></figure>
+    </div>
+    <p class="fine rv">Blender screen recordings are replays on copies of the production sets. The generated films have no exported camera, so frames are reference-camera comparisons with some reframing. Brazil uses illustrated location plates instead of a 3D stage.</p>
+  </div>
+
   <h3 class="sub disp rv">Promos from the same machine</h3>
   <div class="promos">
     <figure class="rv"><div class="m"><video src="assets/video/office/14-space-week-promo.mp4" poster="assets/img/office/14-space-week-promo-poster.jpg" muted loop playsinline autoplay preload="none" aria-label="Space Week promo excerpt"></video></div><figcaption><b>Space Week</b>For school leaders, grades 4–6: a classroom lifts off into space, then lands back in the product demo. Promo and compositing; the game screens are the existing product.</figcaption></figure>
     <figure class="rv"><div class="m"><video src="assets/video/office/15-school-package-promo.mp4" poster="assets/img/office/15-school-package-promo-poster.jpg" muted loop playsinline autoplay preload="none" aria-label="Annual package promo excerpt"></video></div><figcaption><b>Annual school package</b>One folder fans out into seven programs. Shipped as 12 cuts: three openings, two lengths, a teacher and a presenter.</figcaption></figure>
   </div>
 
-  <h3 class="sub disp rv">Film craft</h3>
-  <div class="bts">
-    <figure class="rv"><img data-zoom="" src="assets/img/25-riverbank-shot-plan.jpg" alt="Shot plan beside the final film frames" loading="lazy"><figcaption><b>Plan every shot</b> The shot plan on top, the finished film below.</figcaption></figure>
-    <figure class="rv"><img data-zoom="" src="assets/img/26-space-blender-stage.jpg" alt="Blender blocking beside the animation frame" loading="lazy"><figcaption><b>Stage it in 3D</b> Blender blocking that locks camera and layout.</figcaption></figure>
-    <figure class="rv"><img data-zoom="" src="assets/img/24-leaf-qa-revision.jpg" alt="Before and after a QA revision" loading="lazy"><figcaption><b>QA catches it</b> A flat leaf replaces an upright one so the beetles can move.</figcaption></figure>
-    <figure class="rv"><img data-zoom="" src="assets/img/23-decision-board.jpg" alt="Decision board cards" loading="lazy"><figcaption><b>One decision board</b> Every human call lands here as a card.</figcaption></figure>
-  </div>
-  <div class="facts">
+<div class="facts">
     <div class="sk rv"><h4>Calibrated, not strict</h4><p>In one day the checker raised 78 findings, and 61 were taste notes, not defects. After calibration, a four-film production day closed in about 14 hours instead of 48.</p></div>
     <div class="sk rv"><h4>One fix round</h4><p>Endless review loops were eating about half of production time. Now each piece gets one fix round, and a second rejection comes to me.</p></div>
     <div class="sk rv"><h4>Toolkit</h4><p>Python orchestration, coding agents, Blender staging, FFmpeg assembly, Higgsfield image and video models, TTS and voice, lip-sync, S3 delivery. The Office runs on plain HTML, CSS and JavaScript.</p></div>
@@ -194,7 +288,7 @@
 
 <section class="block wrap" id="films">
   <div class="sec-head"><h2 class="disp">Films</h2><small>/ animated · made by the machine</small></div>
-  <p class="lead rv">150+ animated films in Hebrew, Arabic and English, for grades 3–9: history, civics, financial literacy, AI ethics, science and math. Two complete series from the machine, in Hebrew:</p>
+  <p class="lead rv">150+ animated films in Hebrew, Arabic and English, for grades 3–9: history, civics, financial literacy, AI ethics, science and math. A few complete films from the machine:</p>
   <div id="film-series"></div>
 </section>
 
@@ -239,7 +333,7 @@
   <img alt="">
 </div>
 
-<script src="assets/films.js?v=20261214b"></script>
-<script src="assets/site.js?v=20261214b"></script>
+<script src="assets/films.js?v=20261214c"></script>
+<script src="assets/site.js?v=20261214c"></script>
 </body>
 </html>
