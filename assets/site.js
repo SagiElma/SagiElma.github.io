@@ -62,17 +62,32 @@
   });
 
   // video modal
-  var modal = document.getElementById('modal'), mv = modal.querySelector('video');
-  function openV(src) { mv.src = src; modal.classList.add('open'); mv.play().catch(function () {}); }
-  function closeV() { mv.pause(); mv.removeAttribute('src'); mv.load(); modal.classList.remove('open'); }
+  var modal = document.getElementById('modal'), mv = modal.querySelector('video'), mi = modal.querySelector('img');
+  var lastFocus = null;
+  function openV(src) { lastFocus = document.activeElement; modal.classList.remove('img'); mv.src = src; modal.classList.add('open'); mv.play().catch(function () {}); }
+  function openI(src, alt) { lastFocus = document.activeElement; modal.classList.add('img', 'open'); mi.src = src; mi.alt = alt || ''; }
+  function closeV() {
+    mv.pause(); mv.removeAttribute('src'); mv.load(); mi.removeAttribute('src');
+    modal.classList.remove('open', 'img');
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  // images marked data-zoom open full size
+  document.querySelectorAll('img[data-zoom]').forEach(function (im) {
+    im.setAttribute('tabindex', '0');
+    im.setAttribute('role', 'button');
+  });
   document.addEventListener('click', function (e) {
     var t = e.target.closest('[data-play]');
-    if (t) { e.preventDefault(); openV(t.getAttribute('data-play')); }
+    if (t) { e.preventDefault(); openV(t.getAttribute('data-play')); return; }
+    var z = e.target.closest('img[data-zoom]');
+    if (z) { e.preventDefault(); openI(z.getAttribute('data-zoom') || z.getAttribute('src'), z.getAttribute('alt')); }
   });
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape') closeV();
-    if ((e.key === 'Enter' || e.key === ' ') && document.activeElement && document.activeElement.hasAttribute('data-play')) {
-      e.preventDefault(); openV(document.activeElement.getAttribute('data-play'));
+    var a = document.activeElement;
+    if ((e.key === 'Enter' || e.key === ' ') && a) {
+      if (a.hasAttribute('data-play')) { e.preventDefault(); openV(a.getAttribute('data-play')); }
+      else if (a.hasAttribute('data-zoom')) { e.preventDefault(); openI(a.getAttribute('data-zoom') || a.getAttribute('src'), a.getAttribute('alt')); }
     }
   });
   modal.querySelector('.x').addEventListener('click', closeV);
