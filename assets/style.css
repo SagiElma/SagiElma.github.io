@@ -341,3 +341,13 @@ img[data-zoom]:focus-visible{outline:2px solid var(--li);outline-offset:2px}
 .modal video::cue{font-family:Inter,system-ui,sans-serif;font-size:1.05em;background:rgba(0,0,0,.72);color:#fff}
 @media (max-width:1080px){.clips{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:820px){.clips{grid-template-columns:1fr 1fr}}
+
+/* story garden v6 */
+.sgv{position:relative}
+.sgv-play{position:absolute;left:12px;bottom:12px;min-height:44px;padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:rgba(8,8,12,.78);color:var(--li);font:600 14px/1 Inter,system-ui,sans-serif;cursor:pointer;backdrop-filter:blur(6px);transition:background .18s ease,transform .18s ease}
+.sgv-play:hover{background:var(--li);color:#0a0a0f;transform:translateY(-1px)}
+.sgv-play:focus-visible{outline:2px solid var(--li);outline-offset:3px}
+.sg-note{margin:10px 2px 12px}
+.sg-stills{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.sg-stills img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;border:1px solid var(--line);cursor:zoom-in;display:block}
+@media (max-width:560px){.sg-stills{grid-template-columns:1fr 1fr}}

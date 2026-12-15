@@ -13,6 +13,10 @@
       name: 'Space Week',
       status: 'in production',
       note: '3D animated series · Hebrew · grades 4–6 · an observatory lifts off into the solar system',
+      show: 1,
+      films: [
+        f('space-observatory-scene', 'The Observatory', 'Full scene with sound · English subtitles', true)
+      ],
       clips: [
         c('space-exact-03-robot-encounter-film', 'Robot encounter'),
         c('space-sun', 'The Sun in the window'),
@@ -70,9 +74,10 @@
     {
       name: 'Math Voyage',
       note: '3D animated math adventures · Hebrew · grade 4',
-      show: 2,
+      show: 3,
       films: [
         f('ws-tower-lock', 'The Tower Lock', 'Order of operations · English subtitles', true),
+        f('math-lights-in-the-fog', 'Lights in the Fog', 'Angles and turns · English subtitles', true),
         f('18-the-captains-die', "The Captain's Die", 'Probability and certainty')
       ]
     },
@@ -80,6 +85,11 @@
       name: 'AI ethics',
       status: 'grades 7–9',
       note: 'Short films about choices online: what to share, what to trust, when to stop and think',
+      show: 2,
+      films: [
+        f('ai-deepfake', 'The Deepfake', 'Would you forward it? · English subtitles', true),
+        f('ai-whose-work', 'Whose Work Is It?', 'AI and schoolwork · English subtitles', true)
+      ],
       clips: [
         c('03-ai-ethics', 'Digital trace'),
         c('teens-07-human-judgment', 'Human judgment'),
@@ -92,6 +102,11 @@
     {
       name: 'Aliyot',
       note: 'Cinematic history series about the journeys to Israel · Hebrew · grades 3–6',
+      show: 2,
+      films: [
+        f('aliyot-passage-by-sea', 'Passage by Sea', 'The night ships of 1947 · English subtitles', true),
+        f('aliyot-growing-city', 'The Growing City', '1924 to 1929 · English subtitles', true)
+      ],
       clips: [
         c('aliyot-departure', 'Departure'),
         c('05-migration', 'Moonlit crossing'),
@@ -102,8 +117,10 @@
       name: 'Exodus',
       status: 'new · grades 7–9',
       note: 'The Courage to Choose · photoreal Bible series · English · a story told as a chain of choices',
-      show: 2,
+      show: 4,
       films: [
+        f('exodus-crossing', 'The Crossing', 'The sea parts · English, with subtitles', true),
+        f('exodus-plagues', 'The Plagues', 'From the Nile to the darkness · English, with subtitles', true),
         f('ws-night-of-departure', 'The Night of Departure', 'What would you carry? · English, with subtitles', true),
         f('tanakh-shore-song', 'Song of the Sea', 'The shore celebration · original English song')
       ],
