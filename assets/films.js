@@ -28,6 +28,28 @@
       ]
     },
     {
+      name: 'Exodus',
+      status: 'new · grades 7–9',
+      note: 'The Courage to Choose · photoreal Bible series · English · a story told as a chain of choices',
+      show: 4,
+      films: [
+        f('exodus-crossing', 'The Crossing', 'The sea parts · English, with subtitles', true),
+        f('exodus-plagues', 'The Plagues', 'From the Nile to the darkness · English, with subtitles', true),
+        f('ws-night-of-departure', 'The Night of Departure', 'What would you carry? · English, with subtitles', true),
+        f('tanakh-shore-song', 'Song of the Sea', 'The shore celebration · original English song')
+      ],
+      clips: [
+        c('tanakh-12-sea-parts', 'The sea parts'),
+        c('tanakh-14-crossing-from-above', 'The crossing'),
+        c('tanakh-16-waters-return', 'The waters return'),
+        c('tanakh-11-outstretched-hand', 'The outstretched hand'),
+        c('tanakh-05-river-turns-red', 'The river turns red'),
+        c('tanakh-09-hail', 'Hail'),
+        c('tanakh-10-locusts', 'Locusts'),
+        c('tanakh-01-staff-to-serpent', 'Staff to serpent')
+      ]
+    },
+    {
       name: 'BioMimicry JH',
       note: '20-film photoreal science series · Hebrew · a field researcher shows how nature solves engineering problems',
       show: 6,
@@ -111,28 +133,6 @@
         c('aliyot-departure', 'Departure'),
         c('05-migration', 'Moonlit crossing'),
         c('04-history', 'Harbor arrival')
-      ]
-    },
-    {
-      name: 'Exodus',
-      status: 'new · grades 7–9',
-      note: 'The Courage to Choose · photoreal Bible series · English · a story told as a chain of choices',
-      show: 4,
-      films: [
-        f('exodus-crossing', 'The Crossing', 'The sea parts · English, with subtitles', true),
-        f('exodus-plagues', 'The Plagues', 'From the Nile to the darkness · English, with subtitles', true),
-        f('ws-night-of-departure', 'The Night of Departure', 'What would you carry? · English, with subtitles', true),
-        f('tanakh-shore-song', 'Song of the Sea', 'The shore celebration · original English song')
-      ],
-      clips: [
-        c('tanakh-12-sea-parts', 'The sea parts'),
-        c('tanakh-14-crossing-from-above', 'The crossing'),
-        c('tanakh-16-waters-return', 'The waters return'),
-        c('tanakh-11-outstretched-hand', 'The outstretched hand'),
-        c('tanakh-05-river-turns-red', 'The river turns red'),
-        c('tanakh-09-hail', 'Hail'),
-        c('tanakh-10-locusts', 'Locusts'),
-        c('tanakh-01-staff-to-serpent', 'Staff to serpent')
       ]
     }
   ];
